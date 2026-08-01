@@ -7,7 +7,7 @@ rg_details = {
     name     = "spoke-rg"
     location = "South India"
   }
-    spoke_rg2 = {
+    spoke_rg5 = {
     name     = "spoke-rg2"
     location = "South India"
   }
